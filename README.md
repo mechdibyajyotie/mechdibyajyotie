@@ -2,6 +2,8 @@
 
 I’m a PhD student at the School of Physical Sciences, Indian Institute of Technology Mandi (IIT Mandi). I study nonclassical correlations and quantum thermodynamics in driven, dissipative open quantum systems, with a focus on cavity quantum electrodynamics (cavity QED).
 
+Alumni @ IISER - Kolkata, BS-MS, Batch of 2020.
+
 [Academic website](https://mechdibyajyotie.github.io/) · [Quantum optics research projects](https://mechdibyajyotie.github.io/#projects)
 
 ## Research expertise
@@ -33,10 +35,5 @@ I’m a PhD student at the School of Physical Sciences, Indian Institute of Tech
   </tr>
 </table>
 
-## Education
 
-BS–MS in Physical Sciences, Indian Institute of Science Education and Research Kolkata (IISER Kolkata), 2020 batch.
-
-## Exchange ideas
-
-I always long for philosophical and interesting discussions. Let’s exchange ideas at [d25084@students.iitmandi.ac.in](mailto:d25084@students.iitmandi.ac.in).
+Hi!! I always long for philosophical and interesting discussions. Let’s exchange ideas at [d25084@students.iitmandi.ac.in](mailto:d25084@students.iitmandi.ac.in).
