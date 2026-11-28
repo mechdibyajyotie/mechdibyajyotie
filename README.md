@@ -1,8 +1,8 @@
-# Dibyajyoti Mech
+# Dibyajyoti Mech | Theoretical Quantum Optics
 
-PhD student in theoretical quantum optics at IIT Mandi. I study nonclassical correlations and thermodynamic signatures in driven, dissipative quantum systems.
+I’m a PhD student at the School of Physical Sciences, Indian Institute of Technology Mandi (IIT Mandi). I study nonclassical correlations and quantum thermodynamics in driven, dissipative open quantum systems, with a focus on cavity quantum electrodynamics (cavity QED).
 
-[Academic website](https://mechdibyajyotie.github.io/) · [Research projects](https://mechdibyajyotie.github.io/#projects)
+[Academic website](https://mechdibyajyotie.github.io/) · [Quantum optics research projects](https://mechdibyajyotie.github.io/#projects)
 
 ## Research expertise
 
@@ -33,4 +33,10 @@ PhD student in theoretical quantum optics at IIT Mandi. I study nonclassical cor
   </tr>
 </table>
 
-[See the diagrams and equations behind these topics](https://mechdibyajyotie.github.io/#research-expertise)
+## Education
+
+BS–MS in Physical Sciences, Indian Institute of Science Education and Research Kolkata (IISER Kolkata), 2020 batch.
+
+## Exchange ideas
+
+I always long for philosophical and interesting discussions. Let’s exchange ideas at [d25084@students.iitmandi.ac.in](mailto:d25084@students.iitmandi.ac.in).
